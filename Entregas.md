@@ -17,4 +17,4 @@
 
 [Plan de Gestion de Proyecto](https://drive.google.com/open?id=0B_-95sT3z4EzMTVldHQ3X1phUVE)
 
-[anexo de administracion pgp](https://drive.google.com/open?id=0B_-95sT3z4EzSURqd1hpREh0OHc)
+[Anexo de Administración del Tratamiento de Riesgos ](https://drive.google.com/open?id=0B_-95sT3z4EzSURqd1hpREh0OHc)
